@@ -49,12 +49,12 @@ Je conçois des systèmes de données et d'IA **de bout en bout** : du traitemen
 
 ## 📌 Projets en vedette
 
-### 🏥 [Assistant d'analyse de protocoles cliniques (PFE 2026)](https://github.com/kabangesylvain-ui/clinical-assistant-ai)
+### 🏥 [Assistant d'analyse de protocoles cliniques ](https://github.com/kabangesylvain-ui/clinical-assistant-ai)
 
 Extraction structurée (titre, phase, indication) à partir de PDF d'essais cliniques avec **Llama 3.2** (Ollama + LangChain), exécuté **en local** pour garder les documents confidentiels.
 **Stack :** Java 17 / Spring Boot · FastAPI · Angular 17 · MySQL · Docker Compose
 
-### 🖼️ [RAG multimodal texte et image (PFE-434)](https://github.com/kabangesylvain-ui/rag-document-assistant)
+### 🖼️ [RAG multimodal texte et image ](https://github.com/kabangesylvain-ui/rag-document-assistant)
 
 Recherche augmentée sur un corpus documentaire illustré : **3 régimes de recherche** (texte→texte, texte→image, image→image), fusion RRF, réponses citant passages **et** figures localisables.
 **Stack :** LlamaIndex · CLIP · Sentence-Transformers · Qdrant · BLIP (VLM/VQA) · FastAPI · Streamlit
