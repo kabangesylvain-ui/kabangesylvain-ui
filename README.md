@@ -36,7 +36,7 @@ Pipeline RAG complet (ingestion, embeddings, base vectorielle). **Pertinence év
 QLoRA sur 5 000 exemples (41,94 M de paramètres entraînés, 1,10 %). **−60 % de temps d'entraînement**, loss finale **0,12** sans surapprentissage.
 
 ### 💳 Détection de churn bancaire — Cas BNP Paribas
-[![Readme Card](https://github-readme-stats.vercel.app/api/pin/?username=kabangesylvain-ui&repo=churn-bnp-paribas&theme=radical)](https://github.com/kabangesylvain-ui/churn-bnp-paribas)
+[![Readme Card](https://github-readme-stats.vercel.app/api/pin/?username=kabangesylvain-ui&repo=churn-bnp-paribas&theme=radical)](http://github.com/kabangesylvain-ui/bnp-churn-prediction)
 
 7 modèles comparés, SHAP, API FastAPI. **F1 0,64 | ROC-AUC 0,87 (+29 % vs baseline) | ROI estimé 25-50 k€**
 
